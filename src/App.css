@@ -1,0 +1,21 @@
+
+
+/* Smooth infinite marquee */
+@keyframes scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 28s linear infinite;
+}
+
+/* Pause scrolling when hovering the container */
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Optional: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll { animation: none; }
+}
