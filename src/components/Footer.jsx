@@ -55,6 +55,18 @@ function Footer() {
             <li className="flex items-center gap-2"><Clock className="w-5 h-5 text-pink-500" /> Sunday: Closed</li>
           </ul>
         </div>
+
+      <div className=" text-center">
+  <button className="absolute left-1/2 transform -translate-x-1/2">
+    <Link
+      to="https://myportfolio14355.netlify.app/"
+      className="px-2 py-2 text-xs bg-pink-600 text-white font-semibold rounded-lg hover:bg-pink-700 transition"
+    >
+      Back to Portfolio
+    </Link>
+  </button>
+</div>
+
       </div>
 
       {/* Social + Copyright */}
@@ -70,12 +82,12 @@ function Footer() {
    <div className="absolute right-6 bottom-15">
   <button
     onClick={scrollToTop}
-    className="group text-xl bg-pink-600/60 hover:bg-pink-700 text-zinc-300 p-3 rounded-full shadow-lg transition relative"
+    className="group cursor-pointer text-xl bg-pink-600/60 hover:bg-pink-700 text-zinc-300 p-3 rounded-full shadow-lg transition relative"
   >
     <FaArrowUp />
 
     {/* Custom tooltip */}
-    <span className="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition bg-pink-800 text-white text-xs rounded px-2 mr-10 py-1 whitespace-nowrap">
+    <span className="absolute bottom-full w-0 overflow-hidden h-0 mb-2 left-1/2 translate-y-5 -translate-x-1/2  opacity-0 group-hover:opacity-100 group-hover:-translate-y-2  group-hover:w-fit group-hover:h-fit rounded-full transition-all ease-in-out duration-500 bg-pink-700 text-white text-xs  px-2 mr-10 py-1 whitespace-nowrap">
       Back to Top
     </span>
   </button>

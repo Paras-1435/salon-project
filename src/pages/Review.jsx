@@ -396,10 +396,10 @@ const formattedDate = `${now.getDate()} ${now.toLocaleString("default", { month:
       <div className="marquee overflow-hidden border-y-2 border-pink-600 py-8">
         <div className="marquee-track flex gap-8 w-max py-8 animate-scroll" style={{ animationDuration: `${reviews.length * 8}s` }}>
           {[...reviews, ...reviews].map((r, i) => (
-            <article key={r.id + "-" + i} className="relative min-w-[280px] max-w-[320px] bg-zinc-900 rounded-2xl shadow-md pt-12 pb-6 px-6">
+            <article key={r.id + "-" + i} className="relative min-w-[280px] max-w-[320px] bg-zinc-900 shadow-gray-400 rounded-2xl shadow-md pt-12 pb-6 px-6">
               {/* Avatar */}
               <div className="absolute left-1/2 -translate-x-1/2 -top-8">
-                <img src={r.avatar || "/images/team1.png"} alt={`${r.name} avatar`} className="w-16 h-16 rounded-full object-cover border-4 border-white shadow-sm" />
+                <img src={r.avatar || "/images/team1.png"} alt={`${r.name} avatar`} className="w-16 h-16 rounded-full object-cover shadow-gray-500 shadow-md" />
               </div>
 
               {/* Content */}
@@ -410,11 +410,11 @@ const formattedDate = `${now.getDate()} ${now.toLocaleString("default", { month:
                     <span key={i} className={i < r.rating ? "inline-block" : "inline-block text-gray-300"}>★</span>
                   ))}
                 </div>
-                <p className="mt-4 text-gray-400 text-sm">{r.text}</p>
+                <p className="mt-4 text-gray-300 text-sm">{r.text}</p>
               </div>
 
               {/* Date & Time */}
-              <span className="absolute bottom-2 left-3 text-xs text-gray-500">{r.date}</span>
+              <span className="absolute bottom-2 left-3 text-xs text-gray-400">{r.date}</span>
             </article>
           ))}
         </div>
